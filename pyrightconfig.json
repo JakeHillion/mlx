@@ -1,0 +1,15 @@
+{
+  "include": ["python/mlx"],
+  "exclude": [
+    "python/tests",
+    "python/scripts",
+    "python/mlx/nn",
+    "python/mlx/optimizers",
+    "python/mlx/extension.py",
+    "python/mlx/core"
+  ],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": "none"
+}

@@ -235,6 +235,7 @@ if __name__ == "__main__":
         "dev": [
             "numpy>=2",
             "pre-commit",
+            "pyright",
             "torch>=2.9",
             "typing_extensions",
         ],
